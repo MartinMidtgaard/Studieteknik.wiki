@@ -3,15 +3,15 @@
 ### Målpind : [Se målpind](Målpind)
 
 ### Mark Down : [Tutorial](https://www.markdowntutorial.com/)
-* ![Italics and Bold](https://user-images.githubusercontent.com/26047139/184599029-0d61f7a6-4c9c-4533-a6c6-1441daf2da97.PNG)
-* ![Headers](https://user-images.githubusercontent.com/26047139/184599142-9d867bc3-bb78-4389-8b58-edd21c0b8a3d.PNG)
-* ![Links 1/2](https://user-images.githubusercontent.com/26047139/184599249-4e08a3d4-d40f-432c-a12d-0a4cc60b54e6.PNG)
-* ![Links 2/2](https://user-images.githubusercontent.com/26047139/184599273-09fee799-5dfd-4f4f-a551-a1ee74bbf3a2.PNG)
-* ![Images](https://user-images.githubusercontent.com/26047139/184599411-fe9f0472-9d14-4116-a63e-54808df7c559.PNG)
-* ![Blockquotes](https://user-images.githubusercontent.com/26047139/184599420-70231f99-4ff7-4bba-9053-3c190fd62fea.PNG)
-* ![Lists 1/2](https://user-images.githubusercontent.com/26047139/184599428-25c35d00-0801-46bb-8199-2e98412e35c1.PNG)
-* ![Lists 2/2](https://user-images.githubusercontent.com/26047139/184599435-7d181ee3-b4f6-440c-b7ed-7f8e38f6deef.PNG)
-* ![Paragraphs](https://user-images.githubusercontent.com/26047139/184599439-1d36c73e-5bb9-4860-8fbf-8b43f7a5d9bc.PNG)
+* [Italics and Bold](https://user-images.githubusercontent.com/26047139/184599029-0d61f7a6-4c9c-4533-a6c6-1441daf2da97.PNG)
+* [Headers](https://user-images.githubusercontent.com/26047139/184599142-9d867bc3-bb78-4389-8b58-edd21c0b8a3d.PNG)
+* [Links 1/2](https://user-images.githubusercontent.com/26047139/184599249-4e08a3d4-d40f-432c-a12d-0a4cc60b54e6.PNG)
+* [Links 2/2](https://user-images.githubusercontent.com/26047139/184599273-09fee799-5dfd-4f4f-a551-a1ee74bbf3a2.PNG)
+* [Images](https://user-images.githubusercontent.com/26047139/184599411-fe9f0472-9d14-4116-a63e-54808df7c559.PNG)
+* [Blockquotes](https://user-images.githubusercontent.com/26047139/184599420-70231f99-4ff7-4bba-9053-3c190fd62fea.PNG)
+* [Lists 1/2](https://user-images.githubusercontent.com/26047139/184599428-25c35d00-0801-46bb-8199-2e98412e35c1.PNG)
+* [Lists 2/2](https://user-images.githubusercontent.com/26047139/184599435-7d181ee3-b4f6-440c-b7ed-7f8e38f6deef.PNG)
+* [Paragraphs](https://user-images.githubusercontent.com/26047139/184599439-1d36c73e-5bb9-4860-8fbf-8b43f7a5d9bc.PNG)
 
 
 
