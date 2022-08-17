@@ -16,11 +16,14 @@
 [My Kanban Board](https://github.com/users/MartinMidtgaard/projects/1)
 
 # Softwareudviklingsmodeller
-Scenarie 1 Jeg(eller firmaet) udvikler software til eget intern brug. Der anvendes kun en enkelt udvikler til formålet.
-* blabla
+Scenarie 1, Jeg(eller firmaet) udvikler software til eget intern brug. Der anvendes kun en enkelt udvikler til formålet.
+* Her passer vandfaldsmodellen
+* 
 
-Scenarie 2 En stor gamingfirma skal udvikle et nyt spil til spillemarked som firmaet forventer at blive rigtigt populære.
-* blabla
+Scenarie 2, En stor gamingfirma skal udvikle et nyt spil til spillemarked som firmaet forventer at blive rigtigt populære.
+* Her passer Agile modellen
+* 
 
-Scenarie 3 Firmaet skal udvikle en app som en udvalgt gruppe af befolkning skal anvende. Firmaet afgøre selv design hvor brugerne bare selv må lære at bruge app’engennem en serie af vejledninger. (f.eks. itsLearningapplikation)
-* blabla
+Scenarie 3, Firmaet skal udvikle en app som en udvalgt gruppe af befolkning skal anvende. Firmaet afgøre selv design hvor brugerne bare selv må lære at bruge app’en gennem en serie af vejledninger. (f.eks. itsLearningapplikation)
+* Her passer vandfaldsmodellen
+* 
