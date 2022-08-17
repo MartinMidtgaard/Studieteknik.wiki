@@ -16,9 +16,9 @@
 [My Kanban Board](https://github.com/users/MartinMidtgaard/projects/1)
 
 # Softwareudviklingsmodeller
-* scenarie 1
+* Scenarie 1
  *
-* scenarie 2
+* Scenarie 2
  *
-* scenarie 3
+* Scenarie 3
  *
