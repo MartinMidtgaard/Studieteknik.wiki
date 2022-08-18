@@ -44,5 +44,3 @@ Efter Indtastning af 1, 2 eller 3
 ![](https://media.discordapp.net/attachments/782961070523809852/1009729754875834378/unknown.png)
 
 ![](https://media.discordapp.net/attachments/782961070523809852/1009729799608090634/unknown.png)
-
-![](https://media.discordapp.net/attachments/782961070523809852/1009729974195990548/unknown.png)
