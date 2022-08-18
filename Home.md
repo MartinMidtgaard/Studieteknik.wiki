@@ -27,8 +27,13 @@ Scenarie 3, Firmaet skal udvikle en app som en udvalgt gruppe af befolkning skal
 
 # Design
 ## User Case
+Diagram
 
-![](https://media.discordapp.net/attachments/782961070523809852/1009731249897734205/unknown.png)
+![](https://media.discordapp.net/attachments/782961070523809852/1009733643691900969/unknown.png)
+
+Beskrivelse
+
+![](https://media.discordapp.net/attachments/782961070523809852/1009735466649653248/unknown.png)
 
 ## Wireframe
 Start Menu
@@ -40,7 +45,9 @@ Efter Indtastning af 1, 2 eller 3
 ![](https://media.discordapp.net/attachments/782961070523809852/1009727868265308190/unknown.png)
 
 ## Mockup
-
+Start Menu
 ![](https://media.discordapp.net/attachments/782961070523809852/1009729754875834378/unknown.png)
+
+Efter Indtastning af 1, 2 eller 3
 
 ![](https://media.discordapp.net/attachments/782961070523809852/1009729974195990548/unknown.png)
