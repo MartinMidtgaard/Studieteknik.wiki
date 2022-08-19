@@ -18,12 +18,16 @@
 # Softwareudviklingsmodeller
 Scenarie 1, Jeg(eller firmaet) udvikler software til eget intern brug. Der anvendes kun en enkelt udvikler til formålet.
 * Her passer vandfaldsmodellen
+* Da det er internt har man med stor sikkerhed alt der skal laves på plads
 
 Scenarie 2, En stor gamingfirma skal udvikle et nyt spil til spillemarked som firmaet forventer at blive rigtigt populære.
 * Her passer Agile modellen
+* Grundet at firmaet forventer det bliver populært og med Agile modellen kan det hjælpe projektet
+* Man kan hurtig ændrer på kravene i projektet så den kan matche hvad som er populært ude i markedet
 
 Scenarie 3, Firmaet skal udvikle en app som en udvalgt gruppe af befolkning skal anvende. Firmaet afgøre selv design hvor brugerne bare selv må lære at bruge app’en gennem en serie af vejledninger. (f.eks. itsLearningapplikation)
 * Her passer vandfaldsmodellen
+* Da firmaet har både bestemt til hvem de laver og hvad de laver
 
 # Design
 ## User Case
