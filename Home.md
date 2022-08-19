@@ -31,6 +31,10 @@ Scenarie 3, Firmaet skal udvikle en app som en udvalgt gruppe af befolkning skal
 * Firmaet har både bestemt til hvem de laver og hvad de laver
 * Brugerne må tilpasse sig app'en via vejledninger
 
+Agile værktøjer som kan bruges i vandfaldsmodellen
+* Kanban kan bruges under hele processen
+* Scrum ville man nok kunne sætte ind i Requirements, Analysis og Design (de punkter hvor man stadigvæk udarbejde hvad der skal ske inden kodningen)
+
 # Design
 ## User Case
 Diagram
